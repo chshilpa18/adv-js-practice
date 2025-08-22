@@ -1,0 +1,20 @@
+//block scope - variables - const or let decared inside a pair of curly braces cannot be accessed outside
+
+const myNum = 10;
+const myName = "Monica";
+if (true) {
+  const myName = "Ross";
+  console.log(myName);
+  console.log(myNum);
+}
+
+function testFn() {
+  const myName = "Chandler";
+  console.log(myName);
+  console.log(myNum);
+}
+
+testFn();
+//function scope - variables - const or let decared inside a function cannot be accessed outside
+
+//global scope - global scope variable with same name as that inside block will not overwrite the variable value from inside the block
